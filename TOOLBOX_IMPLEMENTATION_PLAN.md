@@ -1,8 +1,10 @@
-# BenchPilot Toolbox implementation plan
+# LMBRLY Toolbox implementation plan
+
+This implementation record was written while the product was named BenchPilot. Its architecture notes remain applicable; legacy identifiers and historical context are intentionally preserved where relevant.
 
 ## Current application review
 
-- **Runtime:** Vanilla JavaScript, HTML, and CSS. There is no package manager, bundler, or test runner; the static app is also a PWA served from GitHub Pages and the Windows launcher.
+- **Runtime:** Vanilla JavaScript, HTML, and CSS. There is no package manager, bundler, or test runner; the static LMBRLY app is also a PWA served from GitHub Pages and the Windows launcher.
 - **Navigation and pages:** `index.html` owns the primary navigation. `app.js` owns page selection, HTML rendering, and delegated events in one closure. The mobile bottom navigation currently has six entries, so adding a seventh without a responsive navigation decision would make it cramped.
 - **Existing functionality to preserve:** Dashboard, Projects, versioned Builds, Materials and project allocations, cut planning and saw kerf controls, measurement parsing, local backup/restore, workshop profile, and cloud account/sync UI. The current cut calculator must remain reachable.
 - **Persistence and safety:** The complete workshop is stored in localStorage under a deliberately stable legacy key. The Toolbox foundation migration advances `STATE_VERSION` from 10 to 11 and adds only an ordered tool preference. Loading validates and upgrades prior snapshots; a failed read or migration pauses writes to preserve the original. Backups export the complete snapshot.
@@ -50,7 +52,7 @@
 **Time tools: implemented. Notes: deferred.**
 
 - Stopwatch and up to 20 independent timers store timestamps/durations in the existing settings snapshot. Timers remain accurate across navigation, refresh, and app suspension.
-- Timers show an in-app completion alert when BenchPilot is open. OS/browser notifications are not requested; closed-app notifications are deferred.
+- Timers show an in-app completion alert when LMBRLY is open. OS/browser notifications are not requested; closed-app notifications are deferred.
 - Shared notes collection and one-record project/build integration are deferred because migrating existing free-text project notes needs a backwards-compatible rollout plan.
 
 ### 3. Equipment and maintenance
@@ -76,7 +78,7 @@
 - **Shared notes:** Deferred until a safe migration can preserve existing project note text and render one shared note record in Projects and Builds without duplicating content.
 - **QR codes and label generator:** Deferred until stable record routes and account authorization can be verified. A printed QR code must not expose private records to signed-out users.
 - **Dashboard widgets for the new tools:** Deferred until each tool has shared calculation functions and direct-use widget behavior; shortcut-only widgets would not meet the product brief.
-- **Background timer notifications:** Deferred because they require browser notification permission and browser/platform behavior varies. In-app alerts work while BenchPilot is open.
+- **Background timer notifications:** Deferred because they require browser notification permission and browser/platform behavior varies. In-app alerts work while LMBRLY is open.
 - **Saved calculations and item-weight presets:** Deferred; current calculator inputs/results are intentionally transient.
 
 ## Verification approach
@@ -96,7 +98,7 @@
 - **Single-snapshot sync:** Every edit currently uploads a whole workshop document. Large notes/photo collections can increase payload size and make concurrent edits harder to merge. Start with small records and revisit repository/sync granularity before files or heavy collaboration.
 - **Photo storage and offline use:** IndexedDB plus later Storage upload/download queue is more work than storing a data URL, but avoids localStorage quota failures and repeated binary upload. Introduce it only with Equipment photos.
 - **Legacy notes:** Existing project notes are plain text on the project record. Converting them into shared notes needs a carefully tested migration and a decision on how the older field remains readable by older app versions.
-- **QR access:** A printed code may be scanned while signed out. The safe default is to resolve it only inside BenchPilot after sign-in; public sharing would need a separate explicit feature and policy.
+- **QR access:** A printed code may be scanned while signed out. The safe default is to resolve it only inside LMBRLY after sign-in; public sharing would need a separate explicit feature and policy.
 - **Scope:** The complete brief is a sequence of feature programs, not one release. Each milestone should be reviewable before starting the next, especially before the notes migration, file storage, and record-level sync changes.
 
 ## Repository inspection notes

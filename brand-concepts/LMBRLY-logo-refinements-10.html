@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LMBRLY · Logo refinement explorations</title>
+  <style>
+    :root{color-scheme:light;--pine:#173d34;--deep:#102d28;--leaf:#557b63;--sage:#dce8df;--cream:#f7f7f2;--canvas:#f2f4f0;--ink:#202722;--muted:#657168;--line:#dce3dc;--paper:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:15px/1.5 "Segoe UI",Arial,sans-serif}
+    main{width:min(1340px,calc(100% - 42px));margin:0 auto;padding:46px 0 70px}.eyebrow{margin:0 0 9px;color:var(--pine);font-size:11px;font-weight:750;letter-spacing:.18em;text-transform:uppercase}
+    h1{margin:0;font-size:clamp(35px,5vw,54px);line-height:1.02;letter-spacing:-.05em}.lead{max-width:800px;margin:15px 0 0;color:#5d6961}.approved{display:inline-block;margin:17px 0 28px;padding:7px 11px;border-radius:99px;background:#e2ebe3;color:#3c5948;font-size:12px;font-weight:700}
+    .group-title{display:flex;align-items:baseline;gap:13px;margin:28px 0 14px}.group-title h2{font-size:20px;margin:0;letter-spacing:-.02em}.group-title p{margin:0;color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.card{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 3px 14px #17241c08}.head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:17px 19px 12px}.head h3{margin:0;font-size:16px}.head p{margin:4px 0 0;color:var(--muted);font-size:12px;line-height:1.4}.index{flex:none;color:#869188;font-size:10px;font-weight:750;letter-spacing:.12em}.stage{min-height:153px;display:flex;align-items:center;justify-content:center;gap:16px;padding:15px;background:#fbfcfa;border-top:1px solid #edf0ec;border-bottom:1px solid #edf0ec}.mark{width:102px;height:102px;flex:none}.lock{min-width:0}.word{font-size:29px;font-weight:760;letter-spacing:.13em;line-height:1;white-space:nowrap}.tag{margin-top:8px;color:#58655d;font-size:11px;letter-spacing:.015em}.micro{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 13px 13px}.reverse{min-height:60px;flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:6px 9px;border-radius:9px;background:#14231e;color:#f5f7f2}.reverse svg{width:38px;height:38px;flex:none}.reverse .word{font-size:13px;letter-spacing:.11em}.reverse .tag{margin-top:4px;color:#ced9d0;font-size:9px}.icon{width:58px;height:58px;display:grid;place-items:center;flex:none;background:var(--pine);border-radius:14px;box-shadow:inset 0 1px #ffffff25}.icon svg{width:46px;height:46px}.mono{width:58px;height:58px;display:grid;place-items:center;flex:none;background:#f5f6f2;border:1px solid #e1e5df;border-radius:14px}.mono svg{width:45px;height:45px}.note{margin:18px 0 0;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:#fafbf8;color:#626e65;font-size:13px}.note strong{color:#303c34}.note p{margin:5px 0 0}
+    @media(max-width:780px){main{width:min(100% - 24px,640px);padding-top:30px}.grid{grid-template-columns:1fr}.group-title{display:block}.group-title p{margin-top:4px}.stage{min-height:140px}.mark{width:90px;height:90px}.word{font-size:25px}}
+    @media(max-width:400px){.stage{gap:9px;padding:12px}.mark{width:78px;height:78px}.word{font-size:22px;letter-spacing:.1em}.tag{font-size:10px}.icon,.mono{width:52px;height:52px}.icon svg,.mono svg{width:41px;height:41px}.micro{gap:7px;padding-inline:8px}.reverse{min-width:0}}
+  </style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">LMBRLY · Logo refinement</p>
+  <h1>Ten ways to make<br>the mark unmistakable</h1>
+  <p class="lead">The first five keep Option 04’s L and M contours exactly as drawn and change only color treatment, edge definition, or framing. The next five take a fresh creative route while keeping LMBRLY’s workshop precision as the anchor.</p>
+  <span class="approved">LM joinery · “Your workshop, in order”</span>
+
+  <div class="group-title"><h2>Refine the selected mark</h2><p>Same letter geometry · five display treatments</p></div>
+  <section id="refinements" class="grid" aria-label="Five refinements of Option 04"></section>
+  <div class="group-title"><h2>Explore a new feeling</h2><p>Five alternate identities with more room to surprise</p></div>
+  <section id="new-directions" class="grid" aria-label="Five new LMBRLY logo directions"></section>
+  <aside class="note"><strong>How I’d narrow this set</strong><p>For the closest fit to Option 04, compare 01 (clean edge), 02 (strongest background protection), and 05 (contained icon). For a new visual identity, compare 08 (orbit), 09 (woven rail), and 10 (modular signal). Every card shows the full lockup, a dark-background preview, an application-icon preview, and a one-color preview.</p></aside>
+</main>
+<script>
+  const routedL = 'M26 24H49V108H137V132H26Z';
+  const routedM = 'M49 24L82 58L115 24H137V94H116V57L82 91L63 72Z';
+  const routed = (mode, treatment) => {
+    let L = '#173d34', M = '#dce8df', bg = '#fbfcfa', edgeL = '', edgeM = '', extra = '';
+    if (mode === 'dark') { L = '#e9f0e8'; M = '#8eae96'; bg = '#14231e'; }
+    if (mode === 'icon') { L = '#f5f7f1'; M = '#a9c2aa'; bg = '#173d34'; }
+    if (mode === 'mono') { L = '#173d34'; M = '#173d34'; bg = '#f5f6f2'; }
+    if (treatment === 1) { edgeL = edgeM = `stroke="${mode === 'dark' || mode === 'icon' ? '#14231e' : '#fffef8'}" stroke-width="5" stroke-linejoin="round"`; }
+    if (treatment === 2) { extra = `<path d="${routedL}" fill="none" stroke="#102d28" stroke-width="15" stroke-linejoin="round"/><path d="${routedM}" fill="none" stroke="#102d28" stroke-width="15" stroke-linejoin="round"/><path d="${routedL}" fill="none" stroke="#fffef8" stroke-width="8" stroke-linejoin="round"/><path d="${routedM}" fill="none" stroke="#fffef8" stroke-width="8" stroke-linejoin="round"/>`; }
+    if (treatment === 3) { edgeL = `stroke="${mode === 'dark' ? '#102d28' : '#fffef8'}" stroke-width="8" stroke-linejoin="round"`; edgeM = `stroke="${mode === 'dark' ? '#fffef8' : '#102d28'}" stroke-width="7" stroke-linejoin="round"`; }
+    if (treatment === 4) { extra = `<path d="${routedL}" fill="none" stroke="#fffef8" stroke-width="7" stroke-linejoin="round"/><path d="${routedM}" fill="none" stroke="#fffef8" stroke-width="7" stroke-linejoin="round"/>`; }
+    if (treatment === 5) { L = '#f7f7f2'; M = '#a9c2aa'; edgeL = edgeM = 'stroke="#102d28" stroke-width="4" stroke-linejoin="round"'; }
+    let badge = '';
+    if (treatment === 5) badge = '<rect x="8" y="8" width="144" height="144" rx="28" fill="#173d34" stroke="#dce8df" stroke-width="5"/>';
+    const filter = treatment === 4 && mode !== 'mono' ? ' filter="url(#lift)"' : '';
+    return `<svg viewBox="0 0 160 160" aria-hidden="true"><defs><filter id="lift" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.5"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".26"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>${badge}${extra}<path d="${routedL}" fill="${L}" ${edgeL}${filter}/><path d="${routedM}" fill="${M}" ${edgeM}${filter}/></svg>`;
+  };
+  const fresh = [
+    {name:'06 · Joinery Crest',tone:'CRAFT BADGE',desc:'An architectural shield built around the fitted LM; feels established without looking vintage.',draw:(mode)=>{let rev=mode==='dark'||mode==='icon',mono=mode==='mono',a=mono?'#173d34':rev?'#eaf0e8':'#173d34',b=mono?'#173d34':rev?'#9db99e':'#557b63',cut=rev?'#14231e':'#fbfcfa';return `<svg viewBox="0 0 160 160" aria-hidden="true"><path d="M24 22H136V104L80 140L24 104Z" fill="none" stroke="${a}" stroke-width="8" stroke-linejoin="round"/><path d="M42 42V111H81V95H114" fill="none" stroke="${a}" stroke-width="13" stroke-linecap="square" stroke-linejoin="miter"/><path d="M60 42L81 64L102 42H118V111" fill="none" stroke="${b}" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/><path d="M73 92H89V108H73Z" fill="${cut}"/><path d="M77 96H85V104H77Z" fill="${b}"/></svg>`;}},
+    {name:'07 · Continuous Route',tone:'ONE-LINE MONOGRAM',desc:'A single confident path connects the letters, like a layout route drawn across a plan.',draw:(mode)=>{let rev=mode==='dark'||mode==='icon',mono=mode==='mono',a=mono?'#173d34':rev?'#edf3ec':'#173d34',b=mono?'#173d34':rev?'#a7c39f':'#557b63';return `<svg viewBox="0 0 160 160" aria-hidden="true"><path d="M30 25V130H132V25L81 75L30 25" fill="none" stroke="${a}" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter"/><path d="M81 75L132 25" fill="none" stroke="${b}" stroke-width="11" stroke-linecap="square"/><circle cx="81" cy="75" r="7" fill="${rev?'#14231e':'#fbfcfa'}" stroke="${b}" stroke-width="4"/></svg>`;}},
+    {name:'08 · Orbit Joint',tone:'MODERN SYMBOL',desc:'A circular route with an open joint frames LM as a signal of connected workshop work.',draw:(mode)=>{let rev=mode==='dark'||mode==='icon',mono=mode==='mono',a=mono?'#173d34':rev?'#eaf0e8':'#173d34',b=mono?'#173d34':rev?'#a7c39f':'#557b63',c=rev?'#14231e':'#fbfcfa';return `<svg viewBox="0 0 160 160" aria-hidden="true"><path d="M129 44A58 58 0 1 0 136 91" fill="none" stroke="${a}" stroke-width="8" stroke-linecap="round"/><path d="M41 43V116H84V99H119" fill="none" stroke="${a}" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/><path d="M59 43L82 67L105 43H122V116" fill="none" stroke="${b}" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter"/><path d="M76 96H91V111H76Z" fill="${c}"/><circle cx="133" cy="43" r="9" fill="${b}" stroke="${c}" stroke-width="4"/></svg>`;}},
+    {name:'09 · Woven Rail',tone:'INTERLOCKED',desc:'Two contrasting rails pass through one another at the center, giving the joint a memorable over-under rhythm.',draw:(mode)=>{let rev=mode==='dark'||mode==='icon',mono=mode==='mono',a=mono?'#173d34':rev?'#eaf0e8':'#173d34',b=mono?'#173d34':rev?'#d1ad83':'#a96a43',c=rev?'#14231e':'#fbfcfa';return `<svg viewBox="0 0 160 160" aria-hidden="true"><path d="M29 25V132H132V25L81 76L29 25" fill="none" stroke="${a}" stroke-width="13" stroke-linecap="square" stroke-linejoin="miter"/><path d="M44 35L81 72L119 34V128" fill="none" stroke="${b}" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter"/><path d="M72 64L91 83" stroke="${c}" stroke-width="17" stroke-linecap="square"/><path d="M72 64L91 83" stroke="${a}" stroke-width="9" stroke-linecap="square"/></svg>`;}},
+    {name:'10 · Modular Signal',tone:'GEOMETRIC SYSTEM',desc:'An LM assembled from measured blocks; the amber joint makes a small, ownable signature detail.',draw:(mode)=>{let rev=mode==='dark'||mode==='icon',mono=mode==='mono',a=mono?'#173d34':rev?'#eaf0e8':'#173d34',b=mono?'#173d34':rev?'#95b39a':'#557b63',c=mono?'#173d34':rev?'#d5a05f':'#b87935';return `<svg viewBox="0 0 160 160" aria-hidden="true"><path d="M25 25H43V111H88V130H25Z" fill="${a}"/><path d="M43 25H61L81 47L101 25H120V48L81 87L61 67L43 49Z" fill="${b}"/><path d="M120 25H138V111H120Z" fill="${a}"/><path d="M88 111H138V130H88Z" fill="${a}"/><path d="M75 100H94V119H75Z" fill="${c}"/><path d="M81 106H88V113H81Z" fill="${rev?'#14231e':mono?'#f5f6f2':'#fbfcfa'}"/></svg>`;}}
+  ];
+  const refinements = [
+    {name:'01 · Clean Keyline',tone:'SOFT OUTLINE',desc:'An ivory edge separates the unchanged pine-and-sage mark from busy or dark surfaces.',variant:1},
+    {name:'02 · Double Keyline',tone:'MAXIMUM SEPARATION',desc:'A deep outer contour and warm inner halo hold the two colors apart across light, dark, and image backgrounds.',variant:2},
+    {name:'03 · Inlaid Edge',tone:'CONTRAST PAIR',desc:'The L and M each get a different outline treatment, echoing a contrasting inlay around the joint.',variant:3},
+    {name:'04 · Lifted Edge',tone:'SUBTLE DEPTH',desc:'A fine light keyline and very soft elevation give the flat mark separation without changing its silhouette.',variant:4},
+    {name:'05 · Workshop Badge',tone:'CONTAINED ICON',desc:'The exact mark sits in a deep-pine tile with a fine perimeter, so the surrounding page color cannot interfere.',variant:5}
+  ];
+  function makeRefineCard(item){
+    const svg=(mode)=>routed(mode,item.variant);
+    return `<article class="card"><header class="head"><div><h3>${item.name}</h3><p>${item.desc}</p></div><span class="index">${item.tone}</span></header><div class="stage">${svg('light').replace('<svg ','<svg class="mark" ')}<div class="lock"><div class="word">LMBRLY</div><div class="tag">Your workshop, in order</div></div></div><div class="micro"><div class="reverse">${svg('dark')}<div><div class="word">LMBRLY</div><div class="tag">Your workshop, in order</div></div></div><div class="icon">${svg('icon')}</div><div class="mono">${svg('mono')}</div></div></article>`;
+  }
+  function makeFreshCard(item){
+    const svg=(mode)=>item.draw(mode);
+    return `<article class="card"><header class="head"><div><h3>${item.name}</h3><p>${item.desc}</p></div><span class="index">${item.tone}</span></header><div class="stage">${svg('light').replace('<svg ','<svg class="mark" ')}<div class="lock"><div class="word">LMBRLY</div><div class="tag">Your workshop, in order</div></div></div><div class="micro"><div class="reverse">${svg('dark')}<div><div class="word">LMBRLY</div><div class="tag">Your workshop, in order</div></div></div><div class="icon">${svg('icon')}</div><div class="mono">${svg('mono')}</div></div></article>`;
+  }
+  document.querySelector('#refinements').innerHTML=refinements.map(makeRefineCard).join('');
+  document.querySelector('#new-directions').innerHTML=fresh.map(makeFreshCard).join('');
+</script>
+</body>
+</html>

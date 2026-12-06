@@ -1,0 +1,27 @@
+:root {
+  --lmbrly-graphite: #20252A;
+  --lmbrly-amber: #D98236;
+  --lmbrly-parchment: #E8DDC9;
+  --lmbrly-sage: #657C70;
+
+  --color-bg: var(--lmbrly-parchment);
+  --color-surface: #FFFFFF;
+  --color-text: var(--lmbrly-graphite);
+  --color-primary: var(--lmbrly-amber);
+  --color-primary-text: var(--lmbrly-graphite);
+  --color-border: rgba(32, 37, 42, 0.14);
+}
+
+[data-theme="dark"] {
+  --color-bg: var(--lmbrly-graphite);
+  --color-surface: #2A3036;
+  --color-text: var(--lmbrly-parchment);
+  --color-primary: var(--lmbrly-amber);
+  --color-primary-text: var(--lmbrly-graphite);
+  --color-border: rgba(232, 221, 201, 0.14);
+}
+
+/* Suggested typography:
+   Headings/brand: Montserrat, sans-serif
+   UI/body: Inter, sans-serif
+*/

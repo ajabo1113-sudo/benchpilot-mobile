@@ -2,11 +2,11 @@
 
 ## Status
 
-The initial migration was applied and inspected on the **local Docker Supabase stack**. The hosted project reference `tjanuvjmmrxltzwezccw` (BenchPilot, Ohio) matches `supabase-config.js`; the hosted schema was already present, so only its migration-history record was reconciled. No hosted schema or workshop data was changed.
+The initial migration was applied and inspected on the **local Docker Supabase stack**. The hosted project reference `tjanuvjmmrxltzwezccw` (created under the BenchPilot name, Ohio) matches `supabase-config.js`; the hosted schema was already present, so only its migration-history record was reconciled. LMBRLY is the current product name; the Supabase project label and identifiers are retained. No hosted schema or workshop data was changed.
 
 ## What the migration creates
 
-`migrations/20261118000000_initial_user_workshop.sql` creates one `user_workshop` row per authenticated Supabase user. The `data` column stores the current BenchPilot workshop as a JSON snapshot. `revision` supports the app's optimistic concurrency check when two devices may have changed the snapshot independently.
+`migrations/20261118000000_initial_user_workshop.sql` creates one `user_workshop` row per authenticated Supabase user. The `data` column stores a workshop JSON snapshot in the schema established under the former BenchPilot name; LMBRLY continues to use that compatible structure. `revision` supports the app's optimistic concurrency check when two devices may have changed the snapshot independently.
 
 The app's current client reads and writes `data`, `revision`, and `updated_at`; the migration supplies all three. The client compares revisions and asks the user to choose a device or cloud copy when it detects a conflict. It does not merge individual fields or records.
 
@@ -50,6 +50,6 @@ The owner confirmed the hosted app is signed in and reports cloud status `Synced
 
 ## Remaining verification
 
-1. The hosted Auth redirect allowlist includes the current BenchPilot Pages URL. The Auth configuration has not been changed.
+1. The hosted Auth redirect allowlist includes the current Pages URL (the repository path still contains `benchpilot-mobile`). The Auth configuration has not been changed.
 2. Test offline edits, reconnect sync, and conflict prompts without overwriting the existing snapshot.
 3. Use two test accounts to verify they cannot read or change each other's cloud row.

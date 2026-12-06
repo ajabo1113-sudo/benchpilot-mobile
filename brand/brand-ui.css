@@ -1,0 +1,136 @@
+/* LMBRLY application theme layer. Core logo artwork is always loaded from brand/svg. */
+:root {
+  --green: var(--lmbrly-amber);
+  --green2: var(--lmbrly-sage);
+  --sage: #F0EAE0;
+  --ink: var(--lmbrly-graphite);
+  --muted: #657C70;
+  --line: var(--color-border);
+  --paper: var(--color-surface);
+  --canvas: var(--color-bg);
+  --amber: var(--lmbrly-amber);
+  --shadow: 0 14px 42px rgba(32, 37, 42, .12);
+}
+
+body, button, input, textarea, select {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+body :is(h1, h2, h3, .page-title, .section-title, .detail-title, .detail-panel-title,
+  .banner-title, .calc-result, .stat-value, .stock-dimension, .toolbox-card h2,
+  .empty-state h3, .modal h2, .account-identity-card h2) {
+  font-family: Montserrat, Inter, "Segoe UI", Arial, sans-serif;
+}
+
+.brand {
+  display: block;
+  padding: 0 8px 35px;
+}
+
+.brand-logo {
+  display: block;
+  width: 100%;
+  max-width: 184px;
+  height: auto;
+  object-fit: contain;
+}
+
+.brand-tagline {
+  display: block;
+  margin: 7px 0 0 3px;
+  color: var(--lmbrly-graphite);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+.cloud-auth-brand {
+  display: grid;
+  justify-items: start;
+  gap: 7px;
+  margin: 0 0 17px;
+  padding: 2px 0 15px;
+  border-bottom: 1px solid var(--line);
+}
+
+.cloud-auth-brand .lmbrly-lockup {
+  display: block;
+  width: min(230px, 100%);
+  height: auto;
+}
+
+.cloud-auth-brand > span {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+.button-primary {
+  color: var(--color-primary-text, var(--lmbrly-graphite));
+}
+
+.button-primary:hover {
+  background: var(--green);
+  filter: brightness(.93);
+}
+
+.nav-item.active {
+  background: #F4E7D7;
+  color: var(--lmbrly-graphite);
+}
+
+.nav-item.active .nav-icon {
+  color: var(--lmbrly-graphite);
+}
+
+.welcome-banner,
+.account-identity-card {
+  background: var(--lmbrly-graphite);
+}
+
+.welcome-banner .banner-copy,
+.account-identity-card p:last-child {
+  color: var(--lmbrly-parchment);
+}
+
+.banner-cta {
+  background: var(--lmbrly-parchment);
+  color: var(--lmbrly-graphite);
+}
+
+.project-glyph,
+.stat-glyph,
+.quick-action-card > span,
+.settings-home-icon {
+  background: #F0EAE0;
+  color: var(--lmbrly-graphite);
+}
+
+html[data-brand-surface="dark"] .brand-tagline {
+  display: none;
+}
+
+html[data-brand-surface="dark"] .cloud-auth-brand > span {
+  display: none;
+}
+
+html[data-theme="dark"] .nav-item.active {
+  background: rgba(217, 130, 54, .2);
+  color: var(--lmbrly-parchment);
+}
+
+html[data-theme="dark"] .nav-item.active .nav-icon {
+  color: var(--lmbrly-amber);
+}
+
+html[data-theme="dark"] .banner-cta {
+  background: var(--lmbrly-parchment);
+  color: var(--lmbrly-graphite);
+}
+
+@media (max-width: 700px) {
+  .brand {
+    padding-bottom: 0;
+  }
+}

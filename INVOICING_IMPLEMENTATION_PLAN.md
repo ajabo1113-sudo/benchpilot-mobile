@@ -1,4 +1,6 @@
-# BenchPilot invoicing and quotes
+# LMBRLY invoicing and quotes
+
+This implementation record describes functionality built while the product was named BenchPilot. Historical names in migration identifiers and financial snapshots are retained for compatibility.
 
 ## Implementation delivered
 
@@ -46,7 +48,7 @@ This is an application-level rule because projects and documents currently live 
 3. Try creating a second active document for that project; it should be unavailable. Mark the quote sent, accept it, and convert it. Confirm the project appears on the resulting invoice and is reserved only once.
 4. Print or save the quote/invoice to PDF and check its logo, addresses, line items, amounts, page breaks, and phone layout.
 5. Record multiple partial payments and confirm paid/remaining values and status; complete payment and confirm project reservation releases. Verify overdue after a sent invoice passes its due date.
-6. Update/reload BenchPilot online on every device before syncing version-13 data; older cached app code only accepts snapshots through version 12. Then sign in on the other device to verify snapshot sync. Download a backup and confirm it can be restored without losing customer or document records.
+6. Update/reload LMBRLY online on every device before syncing version-13 data; older cached app code only accepts snapshots through version 12. Then sign in on the other device to verify snapshot sync. Download a backup and confirm it can be restored without losing customer or document records.
 
 ## Deferred Toolbox items retained
 

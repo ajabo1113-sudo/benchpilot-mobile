@@ -1,4 +1,4 @@
-const CACHE_NAME = 'benchpilot-shell-v12';
+const CACHE_NAME = 'lmbrly-shell-v1';
 const APP_SHELL = [
   './',
   './index.html',
@@ -7,9 +7,19 @@ const APP_SHELL = [
   './supabase-config.js',
   './vendor/supabase.min.js',
   './manifest.webmanifest',
+  './brand/brand-ui.css',
   './icon.svg',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './docs/brand-tokens.css',
+  './brand/svg/lmbrly-favicon.svg',
+  './brand/svg/lmbrly-horizontal.svg',
+  './brand/svg/lmbrly-horizontal-monochrome.svg',
+  './brand/svg/lmbrly-horizontal-tagline.svg',
+  './brand/svg/lmbrly-horizontal-reversed.svg',
+  './brand/svg/lmbrly-icon-dark.svg',
+  './brand/svg/lmbrly-icon-light.svg',
+  './brand/png/app-icons/lmbrly-icon-180.png'
 ];
 
 self.addEventListener('install', event => {
@@ -20,7 +30,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(key => key.startsWith('benchpilot-shell-') && key !== CACHE_NAME).map(key => caches.delete(key))))
+      .then(keys => Promise.all(keys.filter(key => (key.startsWith('benchpilot-shell-') || key.startsWith('lmbrly-shell-')) && key !== CACHE_NAME).map(key => caches.delete(key))))
       .then(() => self.clients.claim())
   );
 });

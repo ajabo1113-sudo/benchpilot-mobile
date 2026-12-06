@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LMBRLY · LML and LBL logo round</title>
+  <style>
+    :root{color-scheme:light;--pine:#173d34;--deep:#102d28;--moss:#66806c;--sage:#dce8df;--cream:#f7f7f2;--canvas:#f1f4f0;--ink:#202722;--muted:#647168;--line:#dce3dc;--paper:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:14px/1.48 "Segoe UI",Arial,sans-serif}main{width:min(1420px,calc(100% - 40px));margin:auto;padding:44px 0 72px}
+    .eyebrow{margin:0 0 9px;color:var(--pine);font-size:11px;font-weight:750;letter-spacing:.18em;text-transform:uppercase}h1{margin:0;font-size:clamp(36px,5vw,56px);line-height:1.02;letter-spacing:-.05em}.lead{max-width:820px;margin:15px 0 0;color:#5f6c63;font-size:15px}.decision{display:inline-block;margin:16px 0 20px;padding:7px 11px;border-radius:99px;background:#e2ebe3;color:#3c5948;font-size:12px;font-weight:700}
+    .group{margin-top:25px}.group-head{display:flex;align-items:baseline;gap:13px;margin:0 0 14px}.group-head h2{margin:0;font-size:21px;letter-spacing:-.025em}.group-head p{margin:0;color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 3px 13px #17251c08}.head{min-height:70px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:15px 16px 10px}.head h3{margin:0;font-size:15px;line-height:1.25}.head p{margin:4px 0 0;color:var(--muted);font-size:11px;line-height:1.35}.badge{flex:none;color:#77847b;font-size:9px;font-weight:750;letter-spacing:.1em;white-space:nowrap}.stage{min-height:140px;display:flex;align-items:center;justify-content:center;gap:13px;padding:13px 11px;background:#fbfcfa;border-top:1px solid #edf0ec;border-bottom:1px solid #edf0ec}.large-mark{width:88px;height:88px;flex:none}.lock{min-width:0}.word{font-size:24px;font-weight:760;letter-spacing:.12em;line-height:1;white-space:nowrap}.tag{margin-top:7px;color:#5d6961;font-size:10px;letter-spacing:.01em}.samples{display:flex;align-items:center;gap:8px;padding:9px 10px 11px}.dark-lock{height:54px;min-width:0;flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:5px;background:#14231e;border-radius:8px}.dark-lock svg{width:38px;height:38px;flex:none}.dark-lock .word{font-size:12px;color:#f4f6f1;letter-spacing:.09em}.dark-lock .tag{margin-top:3px;color:#cbd7ce;font-size:8px}.app-icon,.mono-icon{width:52px;height:52px;display:grid;place-items:center;flex:none;border-radius:13px}.app-icon{background:#173d34;box-shadow:inset 0 1px #ffffff2a}.app-icon svg,.mono-icon svg{width:43px;height:43px}.mono-icon{background:#f5f6f2;border:1px solid #e1e5df}.closing{margin-top:21px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:#fafbf8;color:#637067;font-size:12px}.closing strong{color:#2e3a32}.closing p{margin:4px 0 0}
+    @media(max-width:1020px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:660px){main{width:min(100% - 22px,520px);padding-top:28px}.grid{grid-template-columns:1fr}.group-head{display:block}.group-head p{margin-top:4px}.head{min-height:0}.stage{min-height:130px}.large-mark{width:86px;height:86px}.word{font-size:25px}.dark-lock{height:52px}}
+  </style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">LMBRLY · Final modular concept round</p>
+  <h1>Strengthen the rails.<br>Reimagine the letters.</h1>
+  <p class="lead">This updated round follows your latest notes. The modular LML concepts have thicker mirrored outer Ls and no center key. Five additional marks explore LBL, with the final L reversed. The LMBRLY wordmark and tagline stay the same in every lockup.</p>
+  <span class="decision">Approved words held constant · “Your workshop, in order”</span>
+  <section class="group"><header class="group-head"><h2>01–14 · Routed LM</h2><p>Exact Option 04 letter contours · edge and display refinements</p></header><div class="grid" id="routed-grid"></div></section>
+  <section class="group"><header class="group-head"><h2>15–20 · Thick-rail LML</h2><p>Mirrored outer L forms · heavier rails · no center key</p></header><div class="grid" id="lml-grid"></div></section>
+  <section class="group"><header class="group-head"><h2>21–25 · LBL with a reversed final L</h2><p>Three-letter modular marks · left and right rails mirror one another</p></header><div class="grid" id="lbl-grid"></div></section>
+  <aside class="closing"><strong>My read on this direction</strong><p>The heavier mirrored L rails make LML a stronger badge-like monogram. LBL creates a distinctive palindrome, but the B will need enough space between its counters and the side rails to read clearly at app-icon size. I’d compare <b>15</b> against <b>18</b>, then compare LBL concepts <b>21</b>, <b>23</b>, and <b>24</b>.</p></aside>
+</main>
+<script>
+  const LPATH='M26 24H49V108H137V132H26Z';
+  const MPATH='M49 24L82 58L115 24H137V94H116V57L82 91L63 72Z';
+  const routedConcepts=[
+    ['01 · Lifted Edge','YOUR #4 WINNER','The favored contour with a restrained ivory keyline and soft lift.','lift','#173d34','#66806c','none'],
+    ['02 · Double Edge','ALL-SURFACE OUTLINE','Dark outer edge and light inner halo keep both colors distinct.','double','#173d34','#66806c','none'],
+    ['03 · Fine Inlay','QUIET DEFINITION','Slim contrast strokes separate the letters without adding weight.','fine','#173d34','#66806c','none'],
+    ['04 · Crisp Shadow','CLEAN DEPTH','A short, subtle shadow with a warm outline gives the mark a little dimension.','shadow','#173d34','#66806c','none'],
+    ['05 · Pine Tile','YOUR #5 FAVORITE','The two-tone mark sits in a bordered pine tile for a controlled background.','tile','#f7f7f2','#a9c2aa','rounded'],
+    ['06 · Open Frame','FRAMED, NOT BOXED','A light, open-corner frame contains the mark while keeping it airy.','fine','#173d34','#66806c','corners'],
+    ['07 · Chamfer Tile','PRECISION BADGE','Clipped corners echo measured stock and give the icon a sharper silhouette.','tile','#f7f7f2','#a9c2aa','chamfer'],
+    ['08 · Workshop Arch','ARCHITECTURAL','An arch frames the mark like a clean workshop opening.','lift','#173d34','#66806c','arch'],
+    ['09 · Roundel','COMPACT SEAL','A precise circular frame makes the monogram feel like a maker’s stamp.','lift','#173d34','#66806c','circle'],
+    ['10 · Stepped Plate','LAYERED ICON','A double plate adds depth to the badge without changing the letters.','lift','#f7f7f2','#a9c2aa','plate'],
+    ['11 · Slate + Sage','COOLER PALETTE','A graphite L and pale sage M bring a quieter, more technical tone.','double','#303a3c','#afc5bc','none'],
+    ['12 · Pine + Mist','HIGH CONTRAST','Deep pine and cool mist retain the original warmth with a brighter M.','double','#173d34','#d8e7e7','none'],
+    ['13 · Forest Mono','ONE-COLOR MASTER','The complete contour resolves to a single deep-pine mark.','fine','#173d34','#173d34','none'],
+    ['14 · Reverse Stamp','DARK MODE MASTER','A contained reversed treatment for dark surfaces and splash screens.','tile','#f7f7f2','#a9c2aa','rounded']
+  ];
+  function frameSvg(frame,mode){
+    const ink=mode==='dark'?'#a9c2aa':'#173d34',paper=mode==='dark'?'#14231e':'#fbfcfa';
+    if(frame==='rounded')return `<rect x="9" y="9" width="142" height="142" rx="27" fill="#173d34" stroke="#dce8df" stroke-width="4"/>`;
+    if(frame==='chamfer')return `<path d="M35 9H125L151 35V125L125 151H35L9 125V35Z" fill="#173d34" stroke="#dce8df" stroke-width="4"/>`;
+    if(frame==='corners')return `<path d="M25 47V25H47M113 25H135V47M135 113V135H113M47 135H25V113" fill="none" stroke="${ink}" stroke-width="5" stroke-linecap="square"/>`;
+    if(frame==='arch')return `<path d="M14 145V76A66 66 0 0 1 146 76V145" fill="none" stroke="${ink}" stroke-width="5"/>`;
+    if(frame==='circle')return `<circle cx="80" cy="80" r="70" fill="none" stroke="${ink}" stroke-width="5"/><circle cx="80" cy="80" r="62" fill="none" stroke="${ink}" stroke-opacity=".27" stroke-width="1.5"/>`;
+    if(frame==='plate')return `<rect x="16" y="13" width="135" height="135" rx="25" fill="#102d28"/><rect x="9" y="8" width="135" height="135" rx="25" fill="#173d34" stroke="#dce8df" stroke-width="4"/>`;
+    return '';
+  }
+  function routedMark(item,mode){
+    let L=item[4],M=item[5],frame=item[7],stroke='',under='',shadow='',mono=mode==='mono';
+    if(mode==='dark'){L='#edf3ec';M=item[5]==='#173d34'?'#edf3ec':(item[5]==='#66806c'?'#a9c2aa':item[5]);}
+    if(mode==='icon'){L=item[4]==='#f7f7f2'?'#f7f7f2':'#edf3ec';M=item[5]==='#173d34'?'#edf3ec':(item[5]==='#66806c'?'#a9c2aa':item[5]);}
+    if(mono){L='#173d34';M='#173d34';}
+    if(item[3]==='lift'){stroke=`<path d="${LPATH}" fill="none" stroke="#fffef8" stroke-width="8" stroke-linejoin="round"/><path d="${MPATH}" fill="none" stroke="#fffef8" stroke-width="8" stroke-linejoin="round"/>`;shadow='filter="url(#soft)"';}
+    if(item[3]==='double'){under=`<path d="${LPATH}" fill="none" stroke="#102d28" stroke-width="15" stroke-linejoin="round"/><path d="${MPATH}" fill="none" stroke="#102d28" stroke-width="15" stroke-linejoin="round"/><path d="${LPATH}" fill="none" stroke="#fffef8" stroke-width="8" stroke-linejoin="round"/><path d="${MPATH}" fill="none" stroke="#fffef8" stroke-width="8" stroke-linejoin="round"/>`;}
+    if(item[3]==='fine'){stroke=`<path d="${LPATH}" fill="none" stroke="${mode==='dark'?'#14231e':'#fffef8'}" stroke-width="4" stroke-linejoin="round"/><path d="${MPATH}" fill="none" stroke="${mode==='dark'?'#fffef8':'#102d28'}" stroke-width="4" stroke-linejoin="round"/>`;}
+    if(item[3]==='shadow'){stroke=`<path d="${LPATH}" fill="none" stroke="#fffef8" stroke-width="7" stroke-linejoin="round"/><path d="${MPATH}" fill="none" stroke="#fffef8" stroke-width="7" stroke-linejoin="round"/>`;shadow='filter="url(#soft)"';}
+    if(item[3]==='tile'){
+      const framebg=mode==='dark'?'#173d34':frame==='rounded'?'#173d34':'#173d34';
+      L=mode==='mono'?'#f7f7f2':'#f7f7f2';M=mode==='mono'?'#f7f7f2':'#a9c2aa';
+      under=`<rect x="9" y="9" width="142" height="142" rx="${frame==='chamfer'?"0":"27"}" fill="${framebg}" stroke="#dce8df" stroke-width="4"/>`;
+      if(frame==='chamfer')under='<path d="M35 9H125L151 35V125L125 151H35L9 125V35Z" fill="#173d34" stroke="#dce8df" stroke-width="4"/>';
+      if(item[0].startsWith('14'))under='<rect x="9" y="9" width="142" height="142" rx="27" fill="#173d34" stroke="#dce8df" stroke-width="4"/>';
+    }
+    if(frame!=='none'&&item[3]!=='tile')under+=frameSvg(frame,mode);
+    const shadowFilter=`<filter id="soft" x="-30%" y="-30%" width="170%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="2"/><feOffset dy="2"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>`;
+    return `<svg viewBox="0 0 160 160" aria-hidden="true"><defs>${shadowFilter}</defs>${under}${stroke}<path d="${LPATH}" fill="${L}" ${shadow}/><path d="${MPATH}" fill="${M}" ${shadow}/></svg>`;
+  }
+  const lmlConcepts=[
+    ['15 · Heavy Rails','THICKER MIRRORED L','Pine outer Ls flank a compact sage M; the center stays open and clean.','solid'],
+    ['16 · Chalk Inlay','LIGHT M / DARK RAILS','A pale M with a fine outline sits between the stronger mirrored L rails.','outlined'],
+    ['17 · Reversed Field','SAGE L RAILS','Sage outer Ls frame a pine M, giving the mirrored ends the visual weight.','reverse'],
+    ['18 · Modular Badge','APP-ICON FAVORITE','The heavier LML mark sits in a bordered pine tile with a quiet two-tone finish.','badge'],
+    ['19 · Open M','LINE + BLOCK','Solid side rails frame an open-line M; no connector or center ornament.','open'],
+    ['20 · Single Ink','STAMP / ENGRAVE','The same heavier mirrored Ls and M resolve into a one-color mark.','mono']
+  ];
+  const lblConcepts=[
+    ['21 · Block B','BOLD PALINDROME','A solid geometric B sits between broad mirrored L rails.','block'],
+    ['22 · Soft Counters','ROUNDED B','Rounded B counters soften the modular construction without making it playful.','round'],
+    ['23 · Cutout B','NEGATIVE SPACE','A strong B with open counters balances the heavy side Ls.','cutout'],
+    ['24 · LBL Badge','APP-ICON FAVORITE','The three letters sit inside a quiet tile; the reversed final L makes a memorable silhouette.','badge'],
+    ['25 · LBL Mono','STAMP / ENGRAVE','A one-color version tests the reversed-L palindrome without color cues.','mono']
+  ];
+  function lmlMark(kind,mode){
+    const rev=mode==='dark'||mode==='icon',mono=mode==='mono';
+    let rail=mono?'#173d34':rev?'#edf3ec':'#173d34';
+    let mid=mono?'#173d34':rev?'#a9c2aa':'#66806c';
+    let bg=rev?'#14231e':'#fbfcfa';
+    let frame='';
+    if(kind==='reverse'){rail=mono?'#173d34':rev?'#a9c2aa':'#66806c';mid=mono?'#173d34':rev?'#edf3ec':'#173d34';}
+    if(kind==='badge'){
+      frame='<rect x="8" y="8" width="144" height="144" rx="28" fill="#173d34" stroke="#dce8df" stroke-width="4"/>';
+      rail='#f7f7f2';mid='#a9c2aa';
+    }
+    const left='M20 23H48V108H68V136H20Z';
+    const right='M112 23H140V136H92V108H112Z';
+    const m='M48 31H65L80 49L95 31H112V103H94V66L80 81L66 66V103H48Z';
+    if(kind==='open')return `<svg viewBox="0 0 160 160" aria-hidden="true">${frame}<path d="${left}" fill="${rail}"/><path d="${right}" fill="${rail}"/><path d="M50 102V35L80 67L110 35V102" fill="none" stroke="${mid}" stroke-width="13" stroke-linecap="square" stroke-linejoin="miter"/></svg>`;
+    let out='';
+    if(kind==='outlined')out=`<path d="${m}" fill="none" stroke="${rev?'#14231e':'#fffef8'}" stroke-width="7" stroke-linejoin="round"/>`;
+    return `<svg viewBox="0 0 160 160" aria-hidden="true">${frame}<path d="${left}" fill="${rail}"/><path d="${right}" fill="${rail}"/>${out}<path d="${m}" fill="${mid}"/></svg>`;
+  }
+  function lblMark(kind,mode){
+    const rev=mode==='dark'||mode==='icon',mono=mode==='mono';
+    let rail=mono?'#173d34':rev?'#edf3ec':'#173d34';
+    let bfill=mono?'#173d34':rev?'#a9c2aa':'#66806c';
+    let bg=rev?'#14231e':'#fbfcfa',frame='';
+    if(kind==='badge') {frame='<rect x="8" y="8" width="144" height="144" rx="28" fill="#173d34" stroke="#dce8df" stroke-width="4"/>';rail='#f7f7f2';bfill='#a9c2aa';}
+    const left='M18 23H45V118H65V140H18Z';
+    const right='M115 23H142V140H95V118H115Z';
+    const b='M55 31H82C100 31 108 40 108 55C108 66 102 72 92 76C104 79 111 86 111 97C111 111 99 113 81 113H55Z';
+    let counters='';
+    if(kind==='round') counters='<rect x="70" y="45" width="23" height="20" rx="8" fill="'+bg+'"/><rect x="70" y="81" width="26" height="21" rx="9" fill="'+bg+'"/>';
+    else counters='<path d="M70 45H80C86 45 89 49 89 55C89 61 85 64 80 64H70Z" fill="'+bg+'"/><path d="M70 81H81C88 81 92 85 92 92C92 99 88 103 81 103H70Z" fill="'+bg+'"/>';
+    if(kind==='cutout') bfill=mono?'#173d34':rev?'#edf3ec':'#173d34';
+    return `<svg viewBox="0 0 160 160" aria-hidden="true">${frame}<path d="${left}" fill="${rail}"/><path d="${right}" fill="${rail}"/><path d="${b}" fill="${bfill}"/>${counters}</svg>`;
+  }
+  function cardMarkup(item,index,kind){
+    const mark=(mode)=>kind==='routed'?routedMark(item,mode):kind==='lml'?lmlMark(item[3],mode):lblMark(item[3],mode);
+    const title=item[0],badge=item[1],desc=item[2];
+    return `<article class="card"><header class="head"><div><h3>${title}</h3><p>${desc}</p></div><span class="badge">${badge}</span></header><div class="stage">${mark('light').replace('<svg ','<svg class="large-mark" ')}<div class="lock"><div class="word">LMBRLY</div><div class="tag">Your workshop, in order</div></div></div><div class="samples"><div class="dark-lock">${mark('dark')}<div><div class="word">LMBRLY</div><div class="tag">Your workshop, in order</div></div></div><div class="app-icon">${mark('icon')}</div><div class="mono-icon">${mark('mono')}</div></div></article>`;
+  }
+  document.querySelector('#routed-grid').innerHTML=routedConcepts.map((x,i)=>cardMarkup(x,i,'routed')).join('');
+  document.querySelector('#lml-grid').innerHTML=lmlConcepts.map((x,i)=>cardMarkup(x,i,'lml')).join('');
+  document.querySelector('#lbl-grid').innerHTML=lblConcepts.map((x,i)=>cardMarkup(x,i,'lbl')).join('');
+</script>
+</body>
+</html>

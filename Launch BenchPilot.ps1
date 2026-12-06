@@ -10,7 +10,7 @@ $browserCandidates = @(
 $browser = $browserCandidates | Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
 if (-not $browser) {
     Add-Type -AssemblyName PresentationFramework
-    [System.Windows.MessageBox]::Show('Please install Microsoft Edge or Google Chrome to open BenchPilot.', 'BenchPilot') | Out-Null
+    [System.Windows.MessageBox]::Show('Please install Microsoft Edge or Google Chrome to open LMBRLY.', 'LMBRLY') | Out-Null
     exit 1
 }
 
