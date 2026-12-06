@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lmbrly-shell-v1';
+const CACHE_NAME = 'lmbrly-shell-v2';
 const APP_SHELL = [
   './',
   './index.html',

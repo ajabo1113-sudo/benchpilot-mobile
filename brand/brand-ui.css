@@ -23,7 +23,8 @@ body :is(h1, h2, h3, .page-title, .section-title, .detail-title, .detail-panel-t
 }
 
 .brand {
-  display: block;
+  flex-direction: column;
+  align-items: flex-start;
   padding: 0 8px 35px;
 }
 
