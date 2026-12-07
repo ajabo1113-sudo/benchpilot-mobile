@@ -1,13 +1,14 @@
 # LMBRLY branding implementation
 
-The official starting point for the rebrand is the owner-supplied package in [`brand/`](../brand/). Its README and usage guide, plus [`brand-usage.md`](brand-usage.md) and [`brand-tokens.css`](brand-tokens.css), define the identity. Earlier concept explorations and the Phase 0 planning brief are historical and do not supersede these assets.
+The official starting point for the rebrand is the owner-supplied package in [`brand/`](../brand/). The Brand Starter guide, the preserved Designer Source readme and token specification, and [`brand-usage.md`](brand-usage.md) define the identity. Earlier concept explorations and the Phase 0 planning brief are historical and do not supersede these assets.
 
 ## Approved identity and asset use
 
 - Product name: **LMBRLY**.
 - Tagline: **PLAN. MANAGE. MAKE.**
 - Core colors: graphite `#20252A`, amber `#D98236`, parchment `#E8DDC9`, and sage `#657C70`.
-- Main interface/sidebar and sign-in lockups use supplied horizontal SVGs: the graphite wordmark variant on light surfaces and the parchment wordmark with tagline on dark surfaces. The symbol and favicon use supplied mark assets. Installed-app icons use the package's correctly sized PNG exports.
+- The join detail uses `#A94F24` as specified in `brand-tokens.json`.
+- Main interface/sidebar and sign-in lockups use Designer Source SVGs: the primary graphite wordmark on light surfaces and the parchment wordmark on transparent dark surfaces. The symbol and favicon use supplied mark assets. Installed-app icons use the package's correctly sized PNG exports.
 - The 512px icon in the app is sourced from `lmbrly-icon-512.png`. The package file named `pwa-512.png` is actually 1024×1024, so it is not declared as a 512px icon.
 - The core logo is an image and is not recolored from workshop profile settings. Customer workshop logos and colors remain separate profile data and continue to apply where they belong, including customer documents.
 
@@ -25,4 +26,4 @@ Historical database migration names and records are retained. The app's Supabase
 
 `sw.js` precaches the brand token stylesheet, brand UI overrides, application lockups/icons, and the 180px touch icon with the app shell. The browser cache name is now LMBRLY-branded; activation removes the old BenchPilot app-shell cache after the new shell is installed.
 
-The supplied starter package is preserved under `brand/`, including its docs, SVGs, PNGs, and preview. `docs/brand-tokens.css` is the active root token stylesheet. The root `icon.svg` and 192/512 PNG files are compatibility paths used by existing manifest consumers and now resolve to the supplied LMBRLY artwork.
+The supplied Brand Starter package and Designer Source package are preserved under `brand/`. The Designer Source's horizontal and stacked master SVGs contained a mismatched closing group tag; the originals remain untouched under `brand/designer-source/`, and the app uses corrected copies under `brand/svg/`. The dark lockup copies omit only the opaque background rectangle so they sit cleanly on the app's dark surfaces; all logo paths, colors, and lettering remain from the source. `docs/brand-tokens.css` is the active root token stylesheet. The root `icon.svg` and 192/512 PNG files are compatibility paths used by existing manifest consumers and resolve to the supplied LMBRLY artwork.

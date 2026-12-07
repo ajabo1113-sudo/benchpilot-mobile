@@ -36,15 +36,6 @@ body :is(h1, h2, h3, .page-title, .section-title, .detail-title, .detail-panel-t
   object-fit: contain;
 }
 
-.brand-tagline {
-  display: block;
-  margin: 7px 0 0 3px;
-  color: var(--lmbrly-graphite);
-  font-size: 8px;
-  font-weight: 700;
-  letter-spacing: .13em;
-}
-
 .cloud-auth-brand {
   display: grid;
   justify-items: start;
@@ -58,13 +49,6 @@ body :is(h1, h2, h3, .page-title, .section-title, .detail-title, .detail-panel-t
   display: block;
   width: min(230px, 100%);
   height: auto;
-}
-
-.cloud-auth-brand > span {
-  color: var(--muted);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: .13em;
 }
 
 .button-primary {
@@ -106,14 +90,6 @@ body :is(h1, h2, h3, .page-title, .section-title, .detail-title, .detail-panel-t
 .settings-home-icon {
   background: #F0EAE0;
   color: var(--lmbrly-graphite);
-}
-
-html[data-brand-surface="dark"] .brand-tagline {
-  display: none;
-}
-
-html[data-brand-surface="dark"] .cloud-auth-brand > span {
-  display: none;
 }
 
 html[data-theme="dark"] .nav-item.active {

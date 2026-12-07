@@ -1,2 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-<circle cx="256" cy="256" r="256" fill="#20252A"/><path d="M190 142 Q190 126 206 126 H226 Q242 126 242 142 V300 H354 Q370 300 370 316 V336 Q370 352 354 352 H222 Q190 352 190 320 Z" fill="#E8DDC9"/><path d="M242 300 H286 V352 H242 Z" fill="#A94F24" opacity="0.48"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 512 512">
+  <title>LMBRLY Symbol</title>
+  <desc>Rounded geometric L mark with a subtle darker amber join detail.</desc>
+  <g id="LMBRLY-symbol">
+    <circle id="background-disc" cx="256" cy="256" r="256" fill="#20252A"/>
+    <path id="amber-L" d="M190 142 Q190 126 206 126 H226 Q242 126 242 142 V300 H354 Q370 300 370 316 V336 Q370 352 354 352 H222 Q190 352 190 320 Z" fill="#E8DDC9"/>
+    <path id="join-detail" d="M242 300 H286 V352 H242 Z" fill="#A94F24" opacity=".48"/>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lmbrly-shell-v2';
+const CACHE_NAME = 'lmbrly-shell-v3';
 const APP_SHELL = [
   './',
   './index.html',
@@ -16,6 +16,8 @@ const APP_SHELL = [
   './brand/svg/lmbrly-horizontal.svg',
   './brand/svg/lmbrly-horizontal-monochrome.svg',
   './brand/svg/lmbrly-horizontal-tagline.svg',
+  './brand/svg/lmbrly-horizontal-primary.svg',
+  './brand/svg/lmbrly-horizontal-dark-transparent.svg',
   './brand/svg/lmbrly-horizontal-reversed.svg',
   './brand/svg/lmbrly-icon-dark.svg',
   './brand/svg/lmbrly-icon-light.svg',

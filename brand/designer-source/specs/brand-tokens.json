@@ -1,0 +1,21 @@
+{
+  "brand": "LMBRLY",
+  "tagline": "PLAN. MANAGE. MAKE.",
+  "colors": {
+    "graphite": "#20252A",
+    "warmAmber": "#D98236",
+    "parchment": "#E8DDC9",
+    "sage": "#657C70",
+    "joinDetail": "#A94F24"
+  },
+  "typography": {
+    "display": "Montserrat",
+    "body": "Inter"
+  },
+  "principles": [
+    "Preserve the rounded geometric L symbol",
+    "No blueprint grids or tool illustrations in the core mark",
+    "Use amber as a restrained signature accent",
+    "Keep logo proportions and clear space consistent"
+  ]
+}

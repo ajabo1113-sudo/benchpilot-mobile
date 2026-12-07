@@ -59,4 +59,4 @@ Older project data is upgraded locally when the app opens. Existing free-text pa
 - `Launch LMBRLY.ps1` and `Start LMBRLY.cmd` — current Windows app launchers
 - `Launch BenchPilot.ps1`, `Start BenchPilot.cmd`, and the Jabo Workshop launchers — legacy filenames retained for existing shortcuts
 
-See [docs/BRANDING_IMPLEMENTATION.md](docs/BRANDING_IMPLEMENTATION.md) for the asset mapping, typography fallback, and compatibility decisions. The original starter package is preserved in `brand/`; its README and usage documents define the approved identity.
+See [docs/BRANDING_IMPLEMENTATION.md](docs/BRANDING_IMPLEMENTATION.md) for the asset mapping, typography fallback, and compatibility decisions. The supplied Brand Starter and Designer Source packages are preserved under `brand/`; their readme and specifications define the approved identity and vector artwork.
